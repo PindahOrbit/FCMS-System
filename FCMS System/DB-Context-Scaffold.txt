@@ -1,0 +1,1 @@
+﻿Scaffold-DbContext name="FCMSConn" Microsoft.EntityFrameworkCore.SqlServer -context FCMSDbContext -ContextDir Data  -outputdir Models -DataAnnotations -force 
