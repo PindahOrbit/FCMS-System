@@ -14,7 +14,7 @@ namespace FCMS_System.Controllers
     [Authorize(Roles ="Admin")]
     public class PropertiesController : Controller
     {
-        private readonly FCMSDbContext _context;
+        private readonly FCMSDbContext _context; 
 
         public PropertiesController(FCMSDbContext context)
         {
